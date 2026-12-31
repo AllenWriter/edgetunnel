@@ -3,13 +3,16 @@ main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
-#[[kv_namespaces]]
-#binding = "KV"
-#id = ""
+[[kv_namespaces]]
+binding = "KV"
+id = "6004af5e9d844c44821363a897272487"
+
+[observability]
+enabled = true
 
 
 
 
 
 
-# deploy edgetunnel-free
+
