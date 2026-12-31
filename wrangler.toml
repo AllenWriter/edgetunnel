@@ -9,10 +9,8 @@ id = "cfe7e87d9aec4db9950b14101d3a7891"
 
 [observability]
 enabled = true
+head_sampling_rate = 1
 
-
-
-
-
-
-
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
