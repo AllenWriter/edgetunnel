@@ -1,16 +1,16 @@
 name = "worker-free-2612"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
+compatibility_flags = ["nodejs_compat"]
 keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "cfe7e87d9aec4db9950b14101d3a7891"
 
-[observability]
-enabled = true
-head_sampling_rate = 1
 
-[observability.logs]
-enabled = true
-head_sampling_rate = 1
+
+
+
+
+
