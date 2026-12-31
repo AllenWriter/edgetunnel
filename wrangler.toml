@@ -8,9 +8,7 @@ keep_vars = true
 binding = "KV"
 id = "cfe7e87d9aec4db9950b14101d3a7891"
 
-
-
-
-
-
-
+[observability.logs]
+enabled = true
+invocation_logs = true
+persist = true
